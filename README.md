@@ -11,7 +11,7 @@ Build a strong foundation in cybersecurity through hands-on labs and documentati
 
 ---
 
-> 📺 **Channel YouTube:** [Very Research — @veryresearch](https://www.youtube.com/@veryresearch) · 💻 **GitHub:** [veryacademy057-del](https://github.com/veryacademy057-del)
+> 📺 **Channel YouTube:** [Very Research — @veryresearch](https://www.youtube.com/@veryresearch) · 💻 **GitHub:** [veryvea](https://github.com/veryvea)
 
 ## 📖 Tentang
 
@@ -52,4 +52,4 @@ tryhackme-learning-journey/
 ## 🔗 Tautan
 
 - ▶️ YouTube: https://www.youtube.com/@veryresearch
-- 💻 GitHub: https://github.com/veryacademy057-del
+- 💻 GitHub: https://github.com/veryvea
